@@ -1,0 +1,523 @@
+@import url("https://fonts.googleapis.com/css2?family=Spartan:wght@100;200;300;400;500;600;700;800;900&display=swap");
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Spartan", sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+/* Global Styles */
+
+h1 {
+  font-size: 50px;
+  line-height: 64px;
+  color: #222;
+}
+
+h2 {
+  font-size: 46px;
+  line-height: 54px;
+  color: #222;
+}
+
+h4 {
+  font-size: 20px;
+  color: #222;
+}
+
+h6 {
+  font-weight: 700;
+  font-size: 12px;
+  font-family: 'Times New Roman', Times, serif;
+}
+
+p {
+  font-size: 16px;
+  color: #465b52;
+  margin: 15px 0 20px 0;
+}
+
+.section-p1 {
+  padding: 40px 80px;
+}
+
+.section-m1 {
+  margin: 40px 0;
+}
+
+body {
+  width: 100%;
+}
+
+#header{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 20px 80px;
+    background: #E3E6F3;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.06);
+    position: sticky;
+}
+
+#navbar{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    list-style: none;
+}
+
+#navbar li{
+    padding: 0px 20px;
+}
+
+#navbar li a{
+    text-decoration: none;
+    color: black;
+    font-weight: 600;
+    font-size: 16px;
+    transition: 0.3s ease;
+}
+
+
+#navbar li a:hover,
+#navbar li a.active{
+    color: darkcyan;   
+}
+
+#hero{
+    background-image: url("img/hero4.png");
+    height: 90vh;
+    width: 100%;
+    background-size: cover;
+    background-position: top 25% right 0;
+    padding: 10px 80px;
+    display: flex;
+    flex-direction: column ;
+    align-items: flex-start;
+    justify-content: center;
+}
+
+#hero h4{
+    padding-bottom: 0 0 0 15px;
+}
+
+#hero h1{
+    color: #00aa9f;
+}
+
+#hero button{
+    background-image: url(img/button.png);
+    background-color: transparent;
+    color: #00aa9f;
+    border: 0;
+    padding: 14px 80px 14px 65px;
+    background-repeat: no-repeat;
+    font-weight: 600;
+}
+
+
+#feature .feature-box{
+    text-align: center;
+    padding: 25px 15px;
+    width: 180px;
+    box-shadow: 20px 20px 34px #E3E6F3;
+    border: 1px solid #91fff8;
+    margin: 15px 0;
+    border-radius: 10px;
+}
+
+#feature .feature-box img{
+    padding: 20px 0;
+}
+
+
+#feature .feature-box:hover{
+    box-shadow: 20px 20px 34px rgba(7, 160, 255, 0.06);
+}
+
+#feature{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;   
+}
+
+#product1{
+  text-align: center;
+}
+
+#product1 .pro{
+  width: 23%;
+  min-width: 250px;
+  padding: 10px 12px;
+  border: 1px solid goldenrod;
+  border-radius: 30px;
+  box-shadow: 20px 0px 30px #E3E6F3;
+}
+
+#product1 .pro img{
+  width: 100%;
+}
+
+.star{
+  color: gold;
+}
+
+.temp,.temp2{
+  padding: 20px 10px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+/* ---------- Footer Styles ---------- */
+#footer {
+     display: flex;
+     flex-wrap: wrap;
+     justify-content: space-between;
+     background-color: #f8f8f8;
+     padding: 40px 80px;
+     border-top: 1px solid #ccc;
+}
+
+#footer .col {
+     display: flex;
+     flex-direction: column;
+     align-items: flex-start;
+     margin-bottom: 20px;
+     width: 23%;
+}
+
+#footer .logo {
+     margin-bottom: 20px;
+     width: 120px;
+}
+
+#footer h4 {
+     font-size: 18px;
+     margin-bottom: 15px;
+     color: #222;
+}
+
+#footer p {
+     font-size: 14px;
+     color: #555;
+     margin: 5px 0;
+}
+
+#footer a {
+     font-size: 14px;
+     color: #555;
+     text-decoration: none;
+     margin-bottom: 10px;
+     transition: 0.3s ease;
+}
+
+#footer a:hover {
+     color: darkcyan;
+     text-decoration: underline;
+}
+
+#footer .follow .icon i {
+     color: #465b52;
+     margin-right: 10px;
+     cursor: pointer;
+     transition: 0.3s ease;
+}
+
+#footer .follow .icon i:hover {
+     color: darkcyan;
+}
+
+#footer .install .row img {
+     border: 1px solid #088178;
+     border-radius: 6px;
+     width: 120px;
+     margin-right: 10px;
+     cursor: pointer;
+}
+
+#footer .install img:last-child {
+     margin-top: 10px;
+}
+
+#footer .copyright {
+     width: 100%;
+     text-align: center;
+     border-top: 1px solid #ccc;
+     padding-top: 20px;
+     margin-top: 20px;
+     font-size: 14px;
+     color: #555;
+}
+
+/* Responsive Footer */
+@media (max-width: 768px) {
+     #footer {
+          flex-direction: column;
+          padding: 30px 20px;
+     }
+
+     #footer .col {
+          width: 100%;
+          margin-bottom: 25px;
+     }
+
+     #footer .copyright {
+          font-size: 13px;
+     }
+}
+
+
+/* ---------- Contact Page Styles ---------- */
+#page-header.contact-header {
+     background-image: url("img/banner/b1.jpg");
+     width: 100%;
+     height: 40vh;
+     background-size: cover;
+     background-position: center;
+     text-align: center;
+     color: white;
+     display: flex;
+     flex-direction: column;
+     justify-content: center;
+}
+
+#page-header h2 {
+     font-size: 36px;
+     margin-bottom: 10px;
+}
+
+#page-header p {
+     font-size: 18px;
+}
+
+/* Contact Details */
+#contact-details {
+     display: flex;
+     align-items: center;
+     justify-content: space-between;
+     flex-wrap: wrap;
+}
+
+#contact-details .details {
+     width: 45%;
+}
+
+#contact-details .details span {
+     font-size: 14px;
+     color: #555;
+}
+
+#contact-details .details h2 {
+     font-size: 26px;
+     margin: 10px 0;
+}
+
+#contact-details .details h3 {
+     font-size: 18px;
+     margin-bottom: 15px;
+}
+
+#contact-details .details li {
+     list-style: none;
+     display: flex;
+     align-items: center;
+     margin-bottom: 10px;
+}
+
+#contact-details .details li i {
+     font-size: 20px;
+     color: darkcyan;
+     margin-right: 15px;
+}
+
+#contact-details .map {
+     width: 50%;
+     height: 400px;
+}
+
+#contact-details .map iframe {
+     width: 100%;
+     height: 100%;
+     border-radius: 8px;
+}
+
+/* Contact Form */
+#form-details {
+     display: flex;
+     justify-content: space-between;
+     margin: 50px;
+     padding: 50px;
+     border: 1px solid #ccc;
+     border-radius: 10px;
+     flex-wrap: wrap;
+}
+
+#form-details form {
+     width: 60%;
+     display: flex;
+     flex-direction: column;
+     align-items: flex-start;
+}
+
+#form-details form span {
+     font-size: 14px;
+     color: #555;
+}
+
+#form-details form h2 {
+     font-size: 28px;
+     margin: 20px 0;
+}
+
+#form-details form input,
+#form-details form textarea {
+     width: 100%;
+     padding: 12px;
+     margin-bottom: 20px;
+     border: 1px solid #ccc;
+     border-radius: 6px;
+}
+
+#form-details form button {
+     background-color: darkcyan;
+     color: white;
+     padding
+}
+
+
+/* ---------- About Page Styles ---------- */
+
+/* Page Header */
+#page-header.about-header {
+     background-image: url("img/banner/about.jpg");
+     width: 100%;
+     height: 35vh;
+     background-size: cover;
+     background-position: center;
+     text-align: center;
+     color: white;
+     display: flex;
+     flex-direction: column;
+     justify-content: center;
+}
+
+#page-header h2 {
+     font-size: 36px;
+     margin-bottom: 10px;
+}
+
+#page-header p {
+     font-size: 16px;
+}
+
+/* About Section */
+#about-us {
+     display: flex;
+     align-items: center;
+     justify-content: space-between;
+     flex-wrap: wrap;
+     margin: 50px 80px;
+}
+
+#about-us .about-image {
+     width: 45%;
+}
+
+#about-us .about-image img {
+     width: 100%;
+     border-radius: 10px;
+}
+
+#about-us .about-text {
+     width: 50%;
+     display: flex;
+     flex-direction: column;
+}
+
+#about-us .about-text h2 {
+     font-size: 28px;
+     margin-bottom: 20px;
+}
+
+#about-us .about-text p {
+     font-size: 14px;
+     color: #555;
+     margin-bottom: 15px;
+}
+
+#about-us .about-text button {
+     width: 150px;
+     padding: 10px;
+     background-color: darkcyan;
+     color: white;
+     border: none;
+     border-radius: 5px;
+     cursor: pointer;
+}
+
+#about-us .about-text button:hover {
+     background-color: #046d6d;
+}
+
+/* Team Section */
+#team {
+     text-align: center;
+     padding: 50px 0;
+}
+
+#team h2 {
+     font-size: 28px;
+     margin-bottom: 30px;
+}
+
+.team-container {
+     display: flex;
+     justify-content: space-around;
+     flex-wrap: wrap;
+}
+
+.team-member {
+     margin: 15px;
+     width: 200px;
+     text-align: center;
+}
+
+.team-member img {
+     width: 150px;
+     height: 150px;
+     border-radius: 50%;
+     margin-bottom: 10px;
+}
+
+.team-member h4 {
+     font-size: 18px;
+     margin-bottom: 5px;
+}
+
+.team-member p {
+     font-size: 14px;
+     color: #555;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+     #about-us {
+          flex-direction: column;
+          margin: 30px 20px;
+     }
+     #about-us .about-image,
+     #about-us .about-text {
+          width: 100%;
+          margin-bottom: 20px;
+     }
+     .team-container {
+          flex-direction: column;
+          align-items: center;
+     }
+}
